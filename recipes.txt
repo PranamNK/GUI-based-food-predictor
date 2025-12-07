@@ -1,0 +1,5 @@
+Pancakes|flour,milk,eggs,sugar,butter|1. Mix flour, sugar, milk, and eggs in a bowl. 2. Heat butter in a pan. 3. Pour batter and cook until golden brown.
+Omelette|eggs,cheese,salt,pepper,butter|1. Whisk eggs with salt and pepper. 2. Melt butter in a pan. 3. Pour eggs, add cheese, and fold when cooked.
+Grilled Cheese Sandwich|bread,cheese,butter|1. Butter one side of each bread slice. 2. Place cheese between slices (butter side out). 3. Grill until cheese melts.
+Fruit Salad|apple,banana,orange,honey|1. Chop all fruits into bite-sized pieces. 2. Drizzle with honey and toss gently.
+Tomato Soup|tomato,onion,garlic,cream,basil|1. Sauté onion and garlic. 2. Add tomatoes and simmer. 3. Blend until smooth and stir in cream.
